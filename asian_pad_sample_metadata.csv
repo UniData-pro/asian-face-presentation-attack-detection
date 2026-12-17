@@ -1,0 +1,33 @@
+id_person,gender,age,ethnos,attack_number,attack_name,video,background,camera_position,view,paper,attributes,light,capture_device,demo_device
+76,female,23,Asian,1,People without attacks,1,Black photo background,At eye level,Close,N/A,Without attributes,N/A,Samsung Galaxy A53,N/A
+76,female,23,Asian,2.2,"2D mask, photo from real video without attributes, attributes are added later, on the table, the lower boundary of the camera is limited by the photo, cropped along the contour",245,White photo background,Straight,Very close,Matte,Wig No. 1.1 + Hat No. 4.1,N/A,Samsung Galaxy A53,N/A
+76,female,23,Asian,3.1,"2D mask on the table wrapped around a cylinder, real background",334,White photo background,Straight,Close,Matte,Glasses No. 2.1,N/A,Samsung Galaxy A53,N/A
+76,female,23,Asian,3.2,"2D mask on a person, eyes not cut out, photo from real video without attributes, attributes are added later, cropped along the contour, real background",353,Brick wall,Straight,Very close,Matte,Wig No. 1.15,N/A,Samsung Galaxy A53,N/A
+76,female,23,Asian,4.1,"2D mask worn by a real person, real background, attributes on the photo",455,Black photo background,Straight,Very close,Glossy,Glasses No. 2.1,N/A,iPhone 14,N/A
+76,female,23,Asian,5.2,"2D mask on a stand, real background, attributes printed on the photo",520,Brick wall,Straight,Very close,Matte,Wig No. 1.1 + Glasses No. 2.1 + Hood No. 6.3,N/A,Samsung Galaxy A53,N/A
+76,female,23,Asian,6.1,"2D mask on a real person, real background, eyes cut out, without attributes",543,White photo background,Straight,Close,Matte,Without attributes,Cold,iPhone 14,N/A
+76,female,23,Asian,6.2,"2D mask on a stand, attributes printed on the photo (printed background)",576,Black photo background,Straight,Very close,Matte,Wig No. 1.1 + Glasses No. 2.1 + Hat No. 4.1,N/A,Samsung Galaxy A53,N/A
+76,female,23,Asian,7.1,"2D mask on a real person, real background, eyes cut out, with attributes",605,Black photo background,Straight,Close,Matte,Glasses No. 2.1,Cold,iPhone 14,N/A
+76,female,23,Asian,7.2,"2D mask on a stand, attributes printed on the photo (printed background) (second device)",616,Black photo background,Straight,Very close,Matte,Wig No. 1.1,N/A,OPPO A18,N/A
+76,female,23,Asian,8.1,2D mask with voluminous face parts on a printed background,673,Brick wall,Straight,Close,Glossy,Glasses No. 2.1,N/A,iPhone 14,N/A
+76,female,23,Asian,9.1,Replay of the person's video on a monitor,716,N/A,Straight,Close,N/A,Wig No. 1.1 + Glasses No. 2.1,N/A,Samsung Galaxy A53,"Samsung U32J590UQI 31.5"""
+76,female,23,Asian,10.1,Replay of the person's video on a phone,858,Red fabric,Straight,Close,N/A,Wig No. 1.1 + Glasses No. 2.1 + Hood No. 6.3,N/A,iPhone 14,Samsung Galaxy A53
+76,female,23,Asian,11.1,Replay of the person's video on a tablet,871,Red fabric,Straight,Very close,N/A,Scarf No. 5.1,N/A,Samsung Galaxy A53,"Apple iPad 10.2"""
+76,female,23,Asian,12.1,Replay of the person's video on a laptop,971,N/A,Straight,Very close,N/A,Wig No. 1.1 + Glasses No. 2.1 + Scarf No. 5.1,N/A,Samsung Galaxy A53,Frbby V16 Pro
+244S,male,36,Asian,1,People without attacks,54,Brick wall,Above,Close,N/A,Wig No. 1.3 + Beard No. 3.3,N/A,Samsung Galaxy A53,N/A
+244S,male,36,Asian,2.2,"2D mask, photo from real video without attributes, attributes are added later, on the table, the lower boundary of the camera is limited by the photo, cropped along the contour",260,Brick wall,Straight,Very close,Matte,Wig No. 1.4 + Beard No. 3.3,N/A,iPhone 14,N/A
+244S,male,36,Asian,3.1,"2D mask on the table wrapped around a cylinder, real background",303,Dark gray photo background,Straight,Very close,Glossy,Without attributes,Warm,Samsung Galaxy A53,N/A
+244S,male,36,Asian,3.2,"2D mask on a person, eyes not cut out, photo from real video without attributes, attributes are added later, cropped along the contour, real background",346,Dark gray photo background,Straight,Close,Matte,Wig No. 1.3,N/A,iPhone 14,N/A
+244S,male,36,Asian,4.1,"2D mask worn by a real person, real background, attributes on the photo",447,Dark gray photo background,Straight,Very close,Glossy,Without attributes,Cold,Samsung Galaxy A53,N/A
+244S,male,36,Asian,5.2,"2D mask on a stand, real background, attributes printed on the photo",498,Blue fabric,Straight,Very close,Matte,Beard No. 3.4,N/A,iPhone 14,N/A
+244S,male,36,Asian,6.1,"2D mask on a real person, real background, eyes cut out, without attributes",523,Dark gray photo background,Straight,Close,Glossy,Without attributes,Cold,iPhone 14,N/A
+244S,male,36,Asian,6.2,"2D mask on a stand, attributes printed on the photo (printed background)",576,Dark gray photo background,Straight,Very close,Matte,Wig No. 1.3 + Glasses No. 2.3 + Beard No. 3.3,N/A,iPhone 14,N/A
+244S,male,36,Asian,7.1,"2D mask on a real person, real background, eyes cut out, with attributes",597,Brick wall,Straight,Close,Glossy,Glasses No. 2.3,Warm,Samsung Galaxy A53,N/A
+244S,male,36,Asian,7.2,"2D mask on a stand, attributes printed on the photo (printed background) (second device)",641,Brick wall,Straight,Very close,Glossy,Wig No. 1.3 + Glasses No. 2.3 + Beard No. 3.3,N/A,OPPO A18,N/A
+244S,male,36,Asian,8.1,2D mask with voluminous face parts on a printed background,674,Black photo background,Straight,Close,Glossy,Glasses No. 2.3,N/A,Samsung Galaxy A53,N/A
+244S,male,36,Asian,9.1,Replay of the person's video on a monitor,734,N/A,Straight,Close,N/A,Wig No. 1.3 + Glasses No. 2.3 + Beard No. 3.4,N/A,iPhone 14,MSI 9S6-3PB8CH-012
+244S,male,36,Asian,10.1,Replay of the person's video on a phone,808,Red fabric,Straight,Close,N/A,Wig No. 1.3 + Glasses No. 2.3 + Beard No. 3.3,N/A,iPhone 14,Samsung Galaxy A53
+244S,male,36,Asian,11.1,Replay of the person's video on a tablet,918,Red fabric,Straight,Close,N/A,Wig No. 1.3 + Glasses No. 2.3,N/A,Samsung Galaxy A53,Samsung Galaxy Tab S9
+244S,male,36,Asian,12.1,Replay of the person's video on a laptop,943,N/A,Straight,Very close,N/A,Wig No. 1.3,N/A,iPhone 14,ASUS Vivobook Go 15
+244S,male,36,Asian,8.2,Silicone mask,1063,Dark gray photo background,From below,Close,N/A,Wig No. 1.4 + Hat No. 4.3,N/A,iPhone 14,N/A
+244S,male,36,Asian,9.2,Silicone mask (second device),1216,Dark gray photo background,From below,Close,N/A,Wig No. 1.4 + Glasses No. 2.3 + Beard No. 3.3 + Hat No. 4.3,N/A,Samsung Galaxy A53,N/A
