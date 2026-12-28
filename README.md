@@ -36,7 +36,7 @@ One person from the preview: a video without attacks and 16 attack scenarios.
 
 ## Statistics
 
-![Dataset statistics](asian-face-presentation-attack-detection_asian-pad-statistics.png)
+![asian-pad-statistics](https://cdn-uploads.huggingface.co/production/uploads/66b9a1accb3c168701cb4c5a/ZWejpxggTuwrI-gxI3i0-.png)
 
 ## Metadata
 
